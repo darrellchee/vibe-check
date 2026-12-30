@@ -28,8 +28,6 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/readme/card-calendar-dark.svg"><img alt="Card: activity calendar for the last 12 months" src="docs/images/readme/card-calendar-light.svg" width="804"></picture>
 </p>
 
-<p align="center"><sub>Sample data</sub></p>
-
 <br>
 
 <a name="set-it-up"></a>
